@@ -50,8 +50,12 @@ h1{font-size:27px;letter-spacing:2px;margin:24px 0 8px}
  transform:translateY(-3px);
  box-shadow:0 8px 24px #00d9ff19;
 }
-.symbol{font-size:18px;font-weight:900}
-.x{background:#050b12;border-color:#344452}
+.x{background:#050b12;border-color:#344452;color:#fff}
+.x img{
+ width:20px;height:20px;
+ object-fit:contain;
+ filter:brightness(0) invert(1);
+}
 footer{margin-top:32px;color:#607c91;font-size:11px}
 .back{display:inline-block;margin-top:20px;color:#45cfe6;text-decoration:none;font-size:12px}
 </style>
@@ -59,6 +63,7 @@ footer{margin-top:32px;color:#607c91;font-size:11px}
 
 <body>
 <main class="card">
+
  <div class="logo">CA</div>
 
  <h1>CYBER ARGUS</h1>
@@ -69,21 +74,31 @@ footer{margin-top:32px;color:#607c91;font-size:11px}
  </p>
 
  <div class="links">
-  <a class="link" href="https://www.instagram.com/cyberargusai/" target="_blank" rel="noopener">
-   <span class="symbol">◎</span> Instagram
+
+  <a class="link"
+     href="https://www.instagram.com/cyberargusai/"
+     target="_blank" rel="noopener">
+     Instagram
   </a>
 
-  <a class="link" href="https://www.linkedin.com/company/cyberargus/home/" target="_blank" rel="noopener">
-   <span class="symbol">in</span> LinkedIn
+  <a class="link"
+     href="https://www.linkedin.com/company/cyberargus/home/"
+     target="_blank" rel="noopener">
+     LinkedIn
   </a>
 
-  <a class="link x" href="https://x.com/cyberargusai" target="_blank" rel="noopener">
-   <span class="symbol">𝕏</span> X
+  <a class="link x"
+     href="https://x.com/cyberargusai"
+     target="_blank" rel="noopener">
+     <img src="https://abs.twimg.com/responsive-web/client-web/icon-ios.b1fc7275.png" alt="">
+     X
   </a>
+
  </div>
 
  <footer>© 2026 CYBER ARGUS. All Rights Reserved.</footer>
  <a class="back" href="../">← Back to Brands</a>
+
 </main>
 </body>
 </html>
