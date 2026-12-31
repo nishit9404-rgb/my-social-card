@@ -41,17 +41,8 @@ body {
     position: absolute;
     top: 18px;
     left: 4.7%;
-    width: 62px;
-    height: 36px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: var(--gradient);
-    color: var(--bg);
-    font-family: "Archivo", Arial, sans-serif;
-    font-size: 16px;
-    font-weight: 800;
+    width: 230px;
+    height: auto;
 }
 
 /* "Exposed SaaS apps" jevu heading */
@@ -180,7 +171,7 @@ h1 {
 
 /* Mobile */
 @media (max-width: 600px) {
-    .logo { left: 20px; }
+    .logo { left: 20px; width: 180px; }
     .tagline { font-size: 12px; }
     .links {
         grid-template-columns: 1fr;
