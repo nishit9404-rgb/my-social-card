@@ -1,0 +1,163 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+    --primary: #ff385c;
+    --primary-dark: #e31c5f;
+    --dark: #222222;
+    --gray: #6a6a6a;
+    --border: #dddddd;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Manrope", Arial, sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    padding: 120px 20px 40px;
+    -webkit-font-smoothing: antialiased;
+}
+
+.card {
+    width: 100%;
+    text-align: center;
+}
+
+/* Logo: website header jevu */
+.logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 76px;
+    display: flex;
+    align-items: center;
+    padding-left: 5.1%;
+    border-bottom: 1px solid var(--border);
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.logo::after {
+    content: ".";
+    color: var(--primary);
+}
+
+/* Heading: tagline upar, motu heading niche */
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tagline {
+    order: -1;
+    margin-bottom: 18px;
+    color: var(--primary);
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+h1 {
+    font-size: clamp(44px, 8vw, 85px);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -0.05em;
+}
+
+/* Links: "Explore by need" pill bar jevu */
+.links {
+    width: 100%;
+    max-width: 680px;
+    display: flex;
+    align-items: center;
+    margin-top: 48px;
+    padding: 9px;
+    border: 1px solid var(--border);
+    border-radius: 60px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.09);
+}
+
+.link {
+    min-height: 72px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark);
+    transition: background 0.2s;
+}
+
+.link:hover {
+    background: #f7f7f7;
+}
+
+.link svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--primary);
+}
+
+.linkedin {
+    border-left: 1px solid #ebebeb;
+}
+
+/* X: "All services" button jevu */
+.x {
+    flex: 0 0 142px;
+    min-height: 48px;
+    background: var(--primary);
+}
+
+.x:hover {
+    background: var(--primary-dark);
+}
+
+.x svg {
+    width: 19px;
+    height: 19px;
+    fill: var(--white);
+}
+
+.footer {
+    margin-top: 48px;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .logo { padding-left: 20px; }
+
+    .links {
+        flex-direction: column;
+        gap: 4px;
+        border-radius: 28px;
+    }
+
+    .link {
+        width: 100%;
+        min-height: 58px;
+        flex: none;
+    }
+
+    .linkedin { border-left: 0; }
+
+    .x { min-height: 50px; }
+}
